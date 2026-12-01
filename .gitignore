@@ -1,0 +1,11 @@
+# private: database, encryption key, setup code, backups
+data/
+*.db
+*.db-wal
+*.db-shm
+secret.key
+setup.token
+node_modules/
+
+# Local Netlify folder
+.netlify

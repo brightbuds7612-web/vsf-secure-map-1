@@ -1,0 +1,16 @@
+{
+    "name":  "vsf-secure-map",
+    "version":  "1.1.0",
+    "private":  true,
+    "description":  "Vishwas Sandalwood Farms secure digital map (standalone server, Railway-ready). No third-party dependencies.",
+    "main":  "server.js",
+    "engines":  {
+                    "node":  "\u003e=22.13"
+                },
+    "scripts":  {
+                    "start":  "node server.js",
+                    "test":  "node scripts/test.js",
+                    "recover":  "node server.js --recover"
+                },
+    "license":  "UNLICENSED"
+}
